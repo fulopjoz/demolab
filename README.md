@@ -1,4 +1,6 @@
-# Gemini DemoLab
+# Gemini DemoLab (fulopjoz fork)
+
+> Fork carrying only `gemini-frontend-design`, adapted for local use (generate-image skill, omp browser verification). The `deep-research` skill was removed: our environment already has stricter, gateway-calibrated research conventions. Track upstream at google-gemini/demolab.
 
 A library of creative, frontend, and experimental agent skills from the Gemini team.
 
